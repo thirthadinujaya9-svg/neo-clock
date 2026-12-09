@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#061329">
+<meta name="description" content="NEO CLOCK Premium futuristic clock">
+<link rel="manifest" href="manifest.json">
+<title>NEO CLOCK V3</title>
+<link rel="stylesheet" href="stylce.css">
+</head>
+<body>
+
+<div class="app">
+
+<header>
+    <div class="brand">NEO <span>CLOCK</span></div>
+    <div class="subtitle">PREMIUM FUTURE EDITION</div>
+    <button id="themeBtn" class="theme-btn">CHANGE THEME ◈</button>
+</header>
+
+<section class="clock-card">
+    <div class="live-label">● LIVE SYSTEM</div>
+    <div id="clock" class="clock">00:00:00</div>
+    <div id="date" class="date">Loading...</div>
+    <div class="zone">SRI LANKA · GMT +5:30</div>
+</section>
+
+<nav class="navigation">
+    <button class="nav-btn active" data-page="home">CLOCK</button>
+    <button class="nav-btn" data-page="stopwatch">STOPWATCH</button>
+    <button class="nav-btn" data-page="alarm">ALARM</button>
+    <button class="nav-btn" data-page="timer">TIMER</button>
+    <button class="nav-btn" data-page="world">WORLD</button>
+</nav>
+
+<main>
+
+<section class="page active" id="home">
+    <h2>WELCOME TO THE FUTURE</h2>
+    <p class="description">Your time. Your world.</p>
+    <button class="main-btn" id="fullscreenBtn">⛶ FULLSCREEN</button>
+    <button class="main-btn" id="installBtn" hidden>↓ INSTALL APP</button>
+    <p id="installStatus" class="small-text"></p>
+</section>
+
+<section class="page" id="stopwatch">
+    <h2>PRECISION STOPWATCH</h2>
+    <div class="big-display" id="watchDisplay">00:00:00.00</div>
+    <button class="main-btn" id="watchStart">START</button>
+    <button class="secondary-btn" id="watchReset">RESET</button>
+</section>
+
+<section class="page" id="alarm">
+    <h2>ALARM SYSTEM</h2>
+    <input type="time" id="alarmInput">
+    <select id="alarmSound">
+        <option value="beep">Classic Beep</option>
+        <option value="high">High Tone</option>
+        <option value="soft">Soft Tone</option>
+    </select>
+    <button class="main-btn" id="alarmSet">SET ALARM</button>
+    <button class="secondary-btn" id="alarmCancel">CANCEL ALARM</button>
+    <p id="alarmStatus" class="description">No alarm set</p>
+</section>
+
+<section class="page" id="timer">
+    <h2>COUNTDOWN TIMER</h2>
+    <div class="timer-inputs">
+        <input type="number" id="timerMinutes" min="0" max="999" placeholder="Minutes">
+        <input type="number" id="timerSeconds" min="0" max="59" placeholder="Seconds">
+    </div>
+    <div class="big-display" id="timerDisplay">00:00</div>
+    <button class="main-btn" id="timerStart">START</button>
+    <button class="secondary-btn" id="timerReset">RESET</button>
+    <p id="timerStatus" class="description"></p>
+</section>
+
+<section class="page" id="world">
+    <h2>WORLD CLOCK</h2>
+    <div class="world-card">
+        <span>SRI LANKA</span>
+        <strong id="sriTime">00:00:00</strong>
+    </div>
+    <div class="world-card">
+        <span>LONDON</span>
+        <strong id="londonTime">00:00:00</strong>
+    </div>
+    <div class="world-card">
+        <span>NEW YORK</span>
+        <strong id="newYorkTime">00:00:00</strong>
+    </div>
+    <div class="world-card">
+        <span>TOKYO</span>
+        <strong id="tokyoTime">00:00:00</strong>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    NEO CLOCK V3 · PREMIUM EDITION
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
